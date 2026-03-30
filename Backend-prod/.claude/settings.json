@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/ritwi/Desktop/IIA_Merge_Release0324/Frontend-test/**)",
+      "Bash(find C:UsersritwiDesktopIIA_Merge_Release0324Backend-prodsrc -name *ChangeRequest*)",
+      "Bash(xargs grep:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\ritwi\\Desktop\\IIA_Merge_Release0324\\Frontend-test\\src\\pages\\dashboard\\queue",
+      "C:\\Users\\ritwi\\Desktop\\IIA_Merge_Release0324\\Frontend-test\\src\\pages\\masters",
+      "C:\\Users\\ritwi\\Desktop\\IIA_Merge_Release0324\\Frontend-test\\src\\pages\\dashboard\\indentCreation"
+    ]
+  }
+}
